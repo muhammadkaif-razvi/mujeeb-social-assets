@@ -1,0 +1,359 @@
+{
+ "theme": "global",
+ "style": "dark",
+ "layout": "stack",
+ "transition": "zoom",
+ "decor": "shapes",
+ "bgx": "dots",
+ "title": "Tune-up or rebuild",
+ "scenes": [
+  {
+   "dur": 6.4,
+   "bg": "light",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "“How much to make",
+      ""
+     ]
+    ],
+    [
+     [
+      "our site",
+      ""
+     ],
+     [
+      "fast?",
+      "accent-ul"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "chat",
+    "name": "Web developer",
+    "status": "online",
+    "initial": "D",
+    "minH": 380,
+    "messages": [
+     {
+      "text": "Our site feels slow. How much to fix it?",
+      "me": true,
+      "meta": "Founder · 9:41",
+      "at": 0.5
+     },
+     {
+      "text": "Honest answer? Depends on WHY it's slow.",
+      "meta": "Developer",
+      "at": 2.4
+     }
+    ]
+   },
+   "visTop": 720,
+   "pills": [
+    {
+     "text": "SaaS founders ⚡",
+     "y": 140,
+     "at": 0,
+     "hot": true
+    }
+   ],
+   "vo": "A founder asks: how much to make our site fast?",
+   "minDur": 6.4
+  },
+  {
+   "dur": 6.2,
+   "bg": "light",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "The price depends",
+      ""
+     ]
+    ],
+    [
+     [
+      "on the",
+      ""
+     ],
+     [
+      "cause",
+      "accent-ul"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "chat",
+    "name": "Web developer",
+    "status": "typing…",
+    "initial": "D",
+    "minH": 380,
+    "messages": [
+     {
+      "text": "Heavy images? A tune-up.",
+      "meta": "",
+      "at": 0.6
+     },
+     {
+      "text": "Heavy foundation? A rebuild.",
+      "meta": "",
+      "at": 1.8
+     },
+     {
+      "text": "So which one is mine? 😬",
+      "me": true,
+      "at": 3.2
+     }
+    ]
+   },
+   "visTop": 720,
+   "vo": "It depends on why it's slow.",
+   "minDur": 6.2
+  },
+  {
+   "dur": 7.4,
+   "bg": "light",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "Path 1:",
+      ""
+     ],
+     [
+      "tune-up",
+      "accent-ul"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "list",
+    "at": 0.8,
+    "step": 1.2,
+    "items": [
+     [
+      "Oversized images",
+      "compress and resize"
+     ],
+     [
+      "Too many scripts",
+      "remove or delay them"
+     ],
+     [
+      "Fonts loaded badly",
+      "load them smarter"
+     ]
+    ]
+   },
+   "visTop": 620,
+   "stickers": [
+    {
+     "emoji": "🔧",
+     "x": 860,
+     "y": 330,
+     "size": 130,
+     "at": 0.6,
+     "rot": -10
+    }
+   ],
+   "vo": "Big images, extra scripts, slow fonts? A tune-up.",
+   "minDur": 7.4
+  },
+  {
+   "dur": 7.0,
+   "bg": "light",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "Path 2:",
+      ""
+     ],
+     [
+      "rebuild",
+      "accent-ul"
+     ]
+    ],
+    [
+     [
+      "when the base is heavy",
+      "soft"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "browser",
+    "url": "yourproduct.com",
+    "headline": "Loading…",
+    "sub": "a page builder plus a stack of plugins",
+    "buttons": [
+     "Start trial"
+    ],
+    "bubbles": [
+     [
+      780,
+      150,
+      96
+     ],
+     [
+      890,
+      330,
+      66
+     ]
+    ],
+    "bubbleAt": 2.0,
+    "thought": "Still loading? 🙃",
+    "thoughtAt": 3.0
+   },
+   "visTop": 820,
+   "shakeAt": 2.0,
+   "vo": "A heavy foundation needs a rebuild.",
+   "minDur": 7.0
+  },
+  {
+   "dur": 7.6,
+   "bg": "light",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "Ask before you pay:",
+      ""
+     ]
+    ],
+    [
+     [
+      "3 questions",
+      "accent-ul"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "list",
+    "at": 0.8,
+    "step": 1.4,
+    "items": [
+     [
+      "What's causing it?",
+      "on our site, specifically"
+     ],
+     [
+      "Tune or rebuild?",
+      "and why"
+     ],
+     [
+      "How do we keep it fast?",
+      "after handover"
+     ]
+    ]
+   },
+   "visTop": 640,
+   "pills": [
+    {
+     "text": "📌 Save for your next speed quote",
+     "y": 1640,
+     "at": 5.4,
+     "hot": true
+    }
+   ],
+   "vo": "Ask: what's the cause, tune or rebuild, and how will it stay fast?",
+   "minDur": 7.6
+  },
+  {
+   "dur": 4.6,
+   "bg": "blue",
+   "layout": "center",
+   "top": 640,
+   "lines": [
+    [
+     [
+      "A good developer",
+      ""
+     ]
+    ],
+    [
+     [
+      "answers #1",
+      "accent"
+     ]
+    ],
+    [
+     [
+      "before you pay.",
+      ""
+     ]
+    ]
+   ],
+   "pills": [
+    {
+     "text": "Send to your co-founder 🤝",
+     "y": 1250,
+     "at": 1.4,
+     "x": 200,
+     "rot": 2
+    }
+   ],
+   "vo": "A good developer answers before you pay.",
+   "minDur": 4.6
+  },
+  {
+   "dur": 7.0,
+   "bg": "light",
+   "brand": true,
+   "brandAt": 4.6,
+   "top": 250,
+   "lines": [
+    [
+     [
+      "Want yours diagnosed?",
+      ""
+     ]
+    ],
+    [
+     [
+      "comment",
+      ""
+     ]
+    ],
+    [
+     [
+      "AUDIT",
+      "accent"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "comment",
+    "keyword": "AUDIT",
+    "sendAt": 1.5,
+    "noteAt": 2.2,
+    "note": [
+     [
+      [
+       "I'll record a ",
+       ""
+      ],
+      [
+       "free",
+       "big"
+      ]
+     ],
+     [
+      [
+       "video audit of ",
+       ""
+      ],
+      [
+       "your site.",
+       "big"
+      ]
+     ]
+    ]
+   },
+   "visTop": 800,
+   "vo": "Want to know why yours is slow? Comment audit.",
+   "minDur": 7.0
+  }
+ ]
+}

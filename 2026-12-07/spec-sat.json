@@ -1,0 +1,297 @@
+{
+ "theme": "global",
+ "style": "editorial",
+ "layout": "center",
+ "transition": "slide",
+ "decor": "none",
+ "bgx": "split",
+ "title": "My about page",
+ "scenes": [
+  {
+   "dur": 6.2,
+   "bg": "light",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "Does your About page",
+      ""
+     ]
+    ],
+    [
+     [
+      "pass these",
+      ""
+     ],
+     [
+      "4?",
+      "accent-ul"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "browser",
+    "url": "mujeebtechnologies.com/about",
+    "headline": "A small, engineer-led studio",
+    "sub": "for SaaS founders",
+    "buttons": [
+     "Get a Free Video Audit"
+    ],
+    "bubbles": [
+     [
+      790,
+      150,
+      90
+     ]
+    ],
+    "bubbleAt": 2.2,
+    "thought": "Who's actually behind this?",
+    "thoughtAt": 3.0
+   },
+   "visTop": 800,
+   "pills": [
+    {
+     "text": "Build in public 🔧",
+     "y": 140,
+     "at": 0,
+     "hot": true
+    }
+   ],
+   "vo": "I checked my own About page. Four checks.",
+   "minDur": 6.2
+  },
+  {
+   "dur": 7.6,
+   "bg": "light",
+   "layout": "stack",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "The checklist",
+      ""
+     ]
+    ],
+    [
+     [
+      "buyers",
+      "accent-ul"
+     ],
+     [
+      "run",
+      ""
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "list",
+    "at": 0.8,
+    "step": 1.3,
+    "items": [
+     [
+      "What you do, for whom",
+      "in one line"
+     ],
+     [
+      "How you work",
+      "step by step"
+     ],
+     [
+      "Honest proof",
+      "nothing padded"
+     ],
+     [
+      "Who is behind it",
+      "a real name"
+     ]
+    ]
+   },
+   "visTop": 640,
+   "pills": [
+    {
+     "text": "📌 Save this checklist",
+     "y": 1640,
+     "at": 6.0,
+     "hot": true
+    }
+   ],
+   "vo": "What you do, how you work, honest proof, who's behind it.",
+   "minDur": 7.6
+  },
+  {
+   "dur": 6.6,
+   "bg": "light",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "Three",
+      ""
+     ],
+     [
+      "pass",
+      "accent-ul"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "versus",
+    "left": {
+     "title": "Could have said",
+     "items": [
+      "Trusted by many teams",
+      "Passionate innovators",
+      "Vague next step"
+     ]
+    },
+    "right": {
+     "title": "Actually says",
+     "items": [
+      "New studio, no logos yet",
+      "Four-step process",
+      "Free audit button"
+     ]
+    },
+    "leftIcon": "🙅",
+    "rightIcon": "✅"
+   },
+   "visTop": 820,
+   "vo": "Three pass: honest, clear process, one next step.",
+   "minDur": 6.6,
+   "stickers": [
+    {
+     "emoji": "✅",
+     "x": 540,
+     "y": 1480,
+     "size": 170,
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "dur": 6.4,
+   "bg": "light",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "One",
+      ""
+     ],
+     [
+      "fail:",
+      "accent-ul"
+     ]
+    ],
+    [
+     [
+      "no name anywhere.",
+      "big"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "browser",
+    "url": "mujeebtechnologies.com/about",
+    "headline": "Built around your time",
+    "sub": "…but by whom?",
+    "buttons": [
+     "Get a Free Video Audit"
+    ],
+    "bubbles": [
+     [
+      790,
+      150,
+      90
+     ],
+     [
+      900,
+      320,
+      64
+     ]
+    ],
+    "bubbleAt": 1.6,
+    "thought": "Who do I email? 🤔",
+    "thoughtAt": 2.6
+   },
+   "visTop": 820,
+   "shakeAt": 1.4,
+   "vo": "One fails. It never says who runs the studio.",
+   "minDur": 6.4
+  },
+  {
+   "dur": 5.0,
+   "bg": "blue",
+   "top": 640,
+   "lines": [
+    [
+     [
+      "Faceless is fine.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Nameless",
+      ""
+     ],
+     [
+      "isn't.",
+      "accent"
+     ]
+    ]
+   ],
+   "pills": [
+    {
+     "text": "Send to a founder friend 🤝",
+     "y": 1250,
+     "at": 1.4,
+     "x": 200,
+     "rot": -2
+    }
+   ],
+   "vo": "Faceless is fine. Nameless isn't.",
+   "minDur": 5.0
+  },
+  {
+   "dur": 7.0,
+   "bg": "light",
+   "layout": "stack",
+   "brand": true,
+   "brandAt": 4.6,
+   "top": 250,
+   "lines": [
+    [
+     [
+      "Want your site checked",
+      ""
+     ]
+    ],
+    [
+     [
+      "the same way?",
+      ""
+     ]
+    ],
+    [
+     [
+      "free audit",
+      "accent"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "browser",
+    "url": "mujeebtechnologies.com",
+    "headline": "Get a free video audit",
+    "sub": "Send one link. Keep the video either way.",
+    "buttons": [
+     "Get my audit"
+    ]
+   },
+   "visTop": 820,
+   "vo": "Want yours checked? Free audit at mujeeb technologies dot com.",
+   "minDur": 7.0
+  }
+ ]
+}

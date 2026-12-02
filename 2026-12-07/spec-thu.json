@@ -1,0 +1,215 @@
+{
+ "theme": "global",
+ "style": "bold",
+ "layout": "poster",
+ "transition": "swipe",
+ "decor": "brackets",
+ "bgx": "paper",
+ "title": "Changelog page",
+ "scenes": [
+  {
+   "dur": 5.0,
+   "bg": "light",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "Last update:",
+      ""
+     ]
+    ],
+    [
+     [
+      "11 months",
+      "accent"
+     ]
+    ],
+    [
+     [
+      "ago.",
+      ""
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "browser",
+    "url": "yourproduct.com/changelog",
+    "headline": "What's new",
+    "sub": "Latest entry: January",
+    "buttons": [
+     "Start trial"
+    ],
+    "bubbles": [
+     [
+      780,
+      150,
+      96
+     ]
+    ],
+    "bubbleAt": 2.0,
+    "thought": "Is anyone still building this?",
+    "thoughtAt": 2.6
+   },
+   "visTop": 820,
+   "shakeAt": 2.0,
+   "pills": [
+    {
+     "text": "SaaS founders 👀",
+     "y": 140,
+     "at": 0,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "bg": "blue",
+   "layout": "center",
+   "top": 640,
+   "lines": [
+    [
+     [
+      "A stale changelog",
+      ""
+     ]
+    ],
+    [
+     [
+      "makes a live product",
+      ""
+     ]
+    ],
+    [
+     [
+      "look",
+      ""
+     ],
+     [
+      "dead.",
+      "accent"
+     ]
+    ]
+   ]
+  },
+  {
+   "dur": 7.6,
+   "bg": "light",
+   "layout": "stack",
+   "top": 250,
+   "lines": [
+    [
+     [
+      "Every entry:",
+      ""
+     ]
+    ],
+    [
+     [
+      "4 parts",
+      "accent-ul"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "list",
+    "at": 0.7,
+    "step": 1.2,
+    "items": [
+     [
+      "What changed",
+      "in the customer's words"
+     ],
+     [
+      "Why it matters",
+      "the job it makes easier"
+     ],
+     [
+      "Who gets it",
+      "plans, roles, regions"
+     ],
+     [
+      "Next step",
+      "help article or the setting"
+     ]
+    ]
+   },
+   "visTop": 640,
+   "pills": [
+    {
+     "text": "📌 Save for your next release",
+     "y": 1640,
+     "at": 5.8,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": "light",
+   "layout": "center",
+   "top": 560,
+   "lines": [
+    [
+     [
+      "Small fixes count.",
+      ""
+     ]
+    ],
+    [
+     [
+      "Unshipped",
+      ""
+     ],
+     [
+      "plans",
+      "accent"
+     ]
+    ],
+    [
+     [
+      "don't.",
+      ""
+     ]
+    ]
+   ],
+   "stickers": [
+    {
+     "emoji": "🗓️",
+     "x": 540,
+     "y": 1050,
+     "size": 170,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "dur": 6.0,
+   "bg": "light",
+   "layout": "stack",
+   "brand": true,
+   "brandAt": 3.8,
+   "top": 250,
+   "lines": [
+    [
+     [
+      "free site audit + guide",
+      ""
+     ]
+    ],
+    [
+     [
+      "link in bio",
+      "accent"
+     ]
+    ]
+   ],
+   "visual": {
+    "type": "profile",
+    "handle": "mujeebtechnologies",
+    "bio": "SaaS websites that explain, rank and convert. Free video audit 👇 mujeebtechnologies.com",
+    "initial": "M"
+   },
+   "visTop": 600
+  }
+ ]
+}
